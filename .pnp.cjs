@@ -36,7 +36,7 @@ const RAW_RUNTIME_STATE =
           ["@types/eslint", "npm:8.56.12"],\
           ["@types/prettier", "npm:3.0.0"],\
           ["eslint", "npm:8.57.1"],\
-          ["prettier", "npm:3.10.1"],\
+          ["prettier", "npm:3.10.2"],\
           ["root-workspace-0b6124", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
         ],\
@@ -4267,7 +4267,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@prettier/plugin-pug", "virtual:4a8294427c2a96c699b85564fe797bfae5f02a042b7731764d75fbf8733727164d88eef12f38e0210b16d92b867777eba7f39da3779c92a71a03fc9b57baf746#npm:3.6.0"],\
           ["@types/prettier", null],\
-          ["prettier", "npm:3.10.1"],\
+          ["prettier", "npm:3.10.2"],\
           ["pug-lexer", "npm:5.0.1"]\
         ],\
         "packagePeers": [\
@@ -5726,7 +5726,7 @@ const RAW_RUNTIME_STATE =
           ["eslint", "npm:8.57.1"],\
           ["eslint-config-prettier", "virtual:8bb17b84ce50f0a33bc4330c4cc8cb94a17e757831277c167c0fca94e31ad1c3ffa7134fb921d9043a1fdb491a44b0adb7a4fbafd3d7469e81d0870ba09df5c8#npm:9.1.0"],\
           ["eslint-plugin-prettier", "virtual:8bb17b84ce50f0a33bc4330c4cc8cb94a17e757831277c167c0fca94e31ad1c3ffa7134fb921d9043a1fdb491a44b0adb7a4fbafd3d7469e81d0870ba09df5c8#npm:5.2.1"],\
-          ["prettier", "npm:3.10.1"]\
+          ["prettier", "npm:3.10.2"]\
         ],\
         "packagePeers": [\
           "@types/eslint",\
@@ -7075,7 +7075,7 @@ const RAW_RUNTIME_STATE =
           ["eslint", "npm:8.57.1"],\
           ["eslint-config-prettier", null],\
           ["eslint-plugin-prettier", "virtual:4a8294427c2a96c699b85564fe797bfae5f02a042b7731764d75fbf8733727164d88eef12f38e0210b16d92b867777eba7f39da3779c92a71a03fc9b57baf746#npm:5.5.7"],\
-          ["prettier", "npm:3.10.1"],\
+          ["prettier", "npm:3.10.2"],\
           ["prettier-linter-helpers", "npm:1.0.1"],\
           ["synckit", "npm:0.12.3"]\
         ],\
@@ -7098,7 +7098,7 @@ const RAW_RUNTIME_STATE =
           ["eslint", "npm:8.57.1"],\
           ["eslint-config-prettier", "virtual:8bb17b84ce50f0a33bc4330c4cc8cb94a17e757831277c167c0fca94e31ad1c3ffa7134fb921d9043a1fdb491a44b0adb7a4fbafd3d7469e81d0870ba09df5c8#npm:9.1.0"],\
           ["eslint-plugin-prettier", "virtual:8bb17b84ce50f0a33bc4330c4cc8cb94a17e757831277c167c0fca94e31ad1c3ffa7134fb921d9043a1fdb491a44b0adb7a4fbafd3d7469e81d0870ba09df5c8#npm:5.2.1"],\
-          ["prettier", "npm:3.10.1"],\
+          ["prettier", "npm:3.10.2"],\
           ["prettier-linter-helpers", "npm:1.0.0"],\
           ["synckit", "npm:0.9.1"]\
         ],\
@@ -8193,7 +8193,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-plugin-prettier", "virtual:4a8294427c2a96c699b85564fe797bfae5f02a042b7731764d75fbf8733727164d88eef12f38e0210b16d92b867777eba7f39da3779c92a71a03fc9b57baf746#npm:5.5.7"],\
           ["eslint-plugin-vue", "virtual:4a8294427c2a96c699b85564fe797bfae5f02a042b7731764d75fbf8733727164d88eef12f38e0210b16d92b867777eba7f39da3779c92a71a03fc9b57baf746#npm:9.33.0"],\
           ["listeningpostwebui", "workspace:src/ListeningPostWebUi"],\
-          ["prettier", "npm:3.10.1"],\
+          ["prettier", "npm:3.10.2"],\
           ["pug", "npm:3.0.4"],\
           ["rollup", "npm:4.69.3"],\
           ["rollup-plugin-pug", "virtual:4a8294427c2a96c699b85564fe797bfae5f02a042b7731764d75fbf8733727164d88eef12f38e0210b16d92b867777eba7f39da3779c92a71a03fc9b57baf746#npm:1.1.1"],\
@@ -8855,10 +8855,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["prettier", [\
-      ["npm:3.10.1", {\
-        "packageLocation": "./.yarn/unplugged/prettier-npm-3.10.1-7f639b023c/node_modules/prettier/",\
+      ["npm:3.10.2", {\
+        "packageLocation": "./.yarn/unplugged/prettier-npm-3.10.2-68d4e49a1f/node_modules/prettier/",\
         "packageDependencies": [\
-          ["prettier", "npm:3.10.1"]\
+          ["prettier", "npm:3.10.2"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -9500,7 +9500,7 @@ const RAW_RUNTIME_STATE =
           ["@types/eslint", "npm:8.56.12"],\
           ["@types/prettier", "npm:3.0.0"],\
           ["eslint", "npm:8.57.1"],\
-          ["prettier", "npm:3.10.1"],\
+          ["prettier", "npm:3.10.2"],\
           ["root-workspace-0b6124", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
         ],\
